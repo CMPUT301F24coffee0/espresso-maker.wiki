@@ -38,13 +38,55 @@
 
 # organizer
 
-| Responsibilities                                                                                             | Collaborators                                                                                             |
-|-------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| Create, update, and manage event capacity.                                       | QRCode                                                            |
-| Create and store a unique promotional QR code.                                           | firebaseDB                                                  |
-| View and manage the waiting list, select/reply participants.                              | notificitationManager: Sends event updates (selected, cancelled, etc.).                                     |
-| Notify entrants about invitations and updates.                                         | WaitingList: Manages waiting list and replacements.                                               |
-| Upload or update event visuals.                                                       | ImageUploader: Handles uploading and updating event posters.                                             |
+| Responsibilities                                                  | Collaborators             |
+|-------------------------------------------------------------------|---------------------------|
+| Create, update, and manage event description/settings             | event                  |
+| Create and store a unique promotional QR code.                    | QRcode               |
+| View and manage the waiting list, select/reply participants.      | WaitingList        |
+| Notify entrants about invitations and updates.                    | notificationManager              |
+| Cancel ineligible entrants                                        | entrantList          |
+|                                                                   |firebaseDB          |
+
+# event
+
+| Responsibilities                                                                                             | Collaborators             |
+|-------------------------------------------------------------------------------------------------------------|---------------------------|
+| Contains information on an event (name, dates, location, description, QR code, organizer)                             | Organizer                 |
+| Display event poster                                                                                        | QRCode                  |
+| Contain images for the event profile                                                                       | Images                    |
+| Generate a unqiue QR code for an event                                                 | entrantList           |
+
+# admin
+
+| Responsibilities                                                                                            | Collaborators             |
+|-------------------------------------------------------------------------------------------------------------|---------------------------|
+| Manage and remove events                                                                                    | Event                     |
+| Remove user profiles (entrants and organizers)                                                              | Entrant                   |
+| Remove images and QR code data                                                                              | Organizer                 |
+| Monitor app policy violations and remove violating facilities                                               | facilityList              |
+| Browse events, profiles, and images in the system                                                           | QRcode                    |
+|                                                                                                             | profile                   |
+
+# waitingList
+
+| Responsibilities                                                                                             | Collaborators             |
+|-------------------------------------------------------------------------------------------------------------|---------------------------|
+| Manage the list of entrants for each event                                                                  | Event                     |
+| Handle entry/exit of entrants to/from the waiting list                                                      | Entrant                   |
+| Support querying for entrant details                                                                        |                           |
+| Interact with the lottery system to select participants                                                     |                           |
+
+# firebaseDB
+| Responsibilities                                                                                             | Collaborators             |
+|-------------------------------------------------------------------------------------------------------------|---------------------------|
+| Handle interactions with Firebase for storing event, entrant, organizer, and profile data.                  | Event                     |
+| Manage real-time updates for event and waiting list changes                                                  | Entrant                   |
+| Support notifications through Firebase                                                                      | Organizer                 |
+| Manage authentication and security for all users                                                            | notificationManager       |
+
+
+
+
 
 
 
