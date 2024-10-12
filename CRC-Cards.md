@@ -21,9 +21,9 @@
 
 | Responsibilities                                                             | Collaborators     |
 |------------------------------------------------------------------------------|-------------------|
-| Join and leave event waiting lists                                            | QRCode           |
+| Join and leave event waiting lists                                            | eventList        |
 | Manage personal profile (name, contact info, profile picture)                | profile     |
-| Receive notifications about lottery results and event updates                 | Notification     |
+| Receive notifications about lottery results and event updates                 | notificationManager   |
 | Accept or decline invitations to events                                       | event           |
-| Scan QR codes to view and register for events                                 |                   |
+| Scan QR codes to view and register for events                                 | QRcode               |
 
