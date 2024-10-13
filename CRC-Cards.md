@@ -84,10 +84,94 @@
 | Support notifications through Firebase                                                                      | Organizer                 |
 | Manage authentication and security for all users                                                            | notificationManager       |
 
+# AcceptedEntrantsList
+
+| Responsibilities                                               | Collaborators     |
+|----------------------------------------------------------------|-------------------|
+| Shows list of accepted entrants from the waiting list          | WaitingList       |
+| Handle entry/exit of entrants to/from the AcceptedEntrantsList | Entrant           |
+| Receive Notifications                                          | Notifications     |
+| Updates to Firebase database                                   | FirebaseDB        |
 
 
+# CancelledEntrantsList
+
+| Responsibilities                                                | Collaborators            |
+|-----------------------------------------------------------------|--------------------------|
+| Show list of cancelled entrants from AcceptedEntrantsList       | AcceptedEntrantsList     |
+| Handle entry/exit of entrants to/from the CancelledEntrantsList | Entrant                  |
+| Receive Notifications                                           | Notifications            |
+| Updates to Firebase database                                    | FirebaseDB               |
+
+# Notifications
+
+| Responsibilities                                            | Collaborators                  |
+|-------------------------------------------------------------|--------------------------------|
+| Send notifications to all entrants on waiting list          | WaitingList                    |
+| Send notifications to all accepted entrants                 | AcceptedEntrantsList           |
+| Send notifications to all cancelled entrants                | CancelledEntrantsList          |
+| Manages organizer interaction to edit/delete notification   | Organizer                      |
 
 
+# QRCode
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Store unique QR code                               | Organizer         |
 
 
+# QRCodeGenerator
 
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Generate unique QR code                            | QRCode            |
+
+
+# QRCodeScanner
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Allows entrant to be event details                 | Entrant           |
+| Allows entrant to sign up for event                | QRCode            |
+
+
+# QRCodeList
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Store all QR codes in a list                       | QRCode            |
+| Save QR codes to firebase database                 | FirebaseDB        |
+| Edit/delete QR codes from firebase                 |                   |
+
+# Images
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Stores image data                                  | ManageImages      |
+| Enforce valid data checks                          | entrant           |
+| Display appropriate app view based on user roles   | organizer         |
+|                                                    | admin             |
+
+# ManageImages
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Upload images                                      | Images            |
+| Display images                                     | Events            |
+| Edit/delete images                                 | Profile           |
+
+# Maps
+
+| Responsibilities                                   | Collaborators     |
+|----------------------------------------------------|-------------------|
+| Display map of where entrants joined event from    | Entrant           |
+| Enable/disable geolocation requirement             | Organizer         |
+
+# Lottery
+
+| Responsibilities                                          | Collaborators            |
+|-----------------------------------------------------------|--------------------------|
+| Randomly select entrants from the waiting list            | WaitingList              |
+| Handle re-selection when an invitation is declined        | AcceptedEntrantsList     |
+| Send notifications to entrants of their lottery outcome   | RejectedEntrantsList     |
+|                                                           | Notifications            |
