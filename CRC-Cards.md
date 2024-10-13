@@ -139,6 +139,11 @@
 | Responsibilities                                   | Collaborators     |
 |----------------------------------------------------|-------------------|
 | Stores image data                                  | ManageImages      |
+|                                                    | Entrant           |
+|                                                    | Organizer         |
+|                                                    | Admin             |
+
+
 
 # ManageImages
 
