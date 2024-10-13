@@ -45,7 +45,9 @@
 | View and manage the waiting list, select/reply participants.      | WaitingList        |
 | Notify entrants about invitations and updates.                    | Notifications              |
 | Cancel ineligible entrants                                        | EntrantList          |
-|                                                                   |FirebaseDB          |
+| Create and update facility profiles                               |FirebaseDB          |
+|                                                                   | Facility            |
+
 
 # Event
 
@@ -91,6 +93,20 @@
 | Shows list of all entrants out of waiting list categorized as accepted, rejected or cancelled  | WaitingList       |
 | Handle entry/exit of entrants to/from the list                                                 | Entrant           |
 | Receive Notifications                                                                          | Notifications     |
+| Updates to Firebase database                                                                   | FirebaseDB        |
+
+# Facility
+
+| Responsibilities                                                                               | Collaborators     |
+|------------------------------------------------------------------------------------------------|-------------------|
+| Stores profile for facility                                                                    | Profile           |
+
+# FacilityList
+
+| Responsibilities                                                                               | Collaborators     |
+|------------------------------------------------------------------------------------------------|-------------------|
+| Shows list of all facilities                                                                   | Facility          |
+| Handle entry/exit of facilities to/from the list                                               | Entrant           |
 | Updates to Firebase database                                                                   | FirebaseDB        |
 
 # Notifications
