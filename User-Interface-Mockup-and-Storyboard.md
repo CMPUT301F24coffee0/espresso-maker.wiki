@@ -9,22 +9,17 @@ https://www.figma.com/design/XCIAVk6hiD88JFQ86qA8UO/coffee0-301-project?node-id=
 ## User Interface Mockup 
 
 **_Initial Screens (sign in/sign up):_**
-![Auth](https://github.com/user-attachments/assets/8deb0980-5919-4612-a980-c5e6499cedab)
-
+![Auth](https://github.com/user-attachments/assets/b2d5490e-e968-4320-a5c6-0af9556ae2bb)
 
 **_Admin UI:_**
-![Admin](https://github.com/user-attachments/assets/60bbbdea-f0c0-4cef-8f84-5694a90c67c7)
-
+![Admin](https://github.com/user-attachments/assets/9a6325cc-9eff-47d7-aee5-ef558fa1b955)
 
 **_Organizer UI:_**
-![Organizer](https://github.com/user-attachments/assets/b453286b-838f-48b4-a94a-b6760a4f6447)
-
+![Organizer](https://github.com/user-attachments/assets/06973bb4-6b72-4339-a8b6-2a868e1fed41)
 
 **_Attendee UI:_**
-![Attendee](https://github.com/user-attachments/assets/830f240c-605a-48f8-94ef-72eda15eda40)
-
+![Attendee](https://github.com/user-attachments/assets/2c29782c-1386-4c24-9705-193c7e860d54)
 
 ## Storyboard
-
-![Storyboard](https://github.com/user-attachments/assets/cf7786d1-08ab-4e45-93f9-ec3f49158731)
+![Storyboard](https://github.com/user-attachments/assets/8c1322ec-eeb6-4e8b-bac1-686d296a8baa)
 
