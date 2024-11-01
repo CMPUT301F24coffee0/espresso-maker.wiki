@@ -1,1 +1,11 @@
-October 31:
+# October 31:
+- The XML for the UI is mostly complete.
+- All the model classes exist.
+- Sign-in functionality exists using firebase.
+- Users shouldn't have to "sign-in", rather the app should use the device ID.
+- A UML diagram is required for part 3.
+- If a non admin user attempts to log in, there should be an error message.
+- We have to:
+  - Update the UI mockups.
+  - Finish the functionality.
+  - Create UML diagrams.
