@@ -2,6 +2,7 @@ This is the documentation for the espresso-maker project.
 
 - [User Interface Mockup and Storyboard](https://github.com/CMPUT301F24coffee0/espresso-maker/wiki/User-Interface-Mockup-and-Storyboard)
 - [CRC Cards](https://github.com/CMPUT301F24coffee0/espresso-maker/wiki/CRC-Cards)
+- [UML](https://github.com/CMPUT301F24coffee0/espresso-maker/wiki/UML)
 
 Progress management:
 
