@@ -28,14 +28,14 @@ Harsh, David, Ishaan:
 - A UML diagram is required for part 3.
 - If a non admin user attempts to log in, there should be an error message.
 - We have to:
-  - Update the UI mockups - Cristina.
+  - Update the UI mockups.
   - Finish the functionality.
-  - Create UML diagrams - Nathan.
+  - Create UML diagrams.
 
 # November 07:
 - Write tests: UI tests and Unit tests (don't connect to firebase, make kinda like a mock firebase)
-- Update UI Mockup
+- Update UI Mockup (if needed)
 - Update Wiki checklist of user stories for halfway point
-- Update Meeting notes to have more dates and corresponding details.
+- Update Meeting notes to have more dates and corresponding details - Cristina
 - Organize files in Android project better.
 - Update backlog every time we finish something or is in progress. Assign the main person(s) working on each User Story.
