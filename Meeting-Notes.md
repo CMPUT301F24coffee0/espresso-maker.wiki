@@ -6,6 +6,7 @@
 
 # October 17:
 - Decided initial distribution of work for Part 3: 
+
 Cristina, Nathan, Eric:
 1. Create Base classes as defined by CRC cards.
 2. Create respective tests for these classes to ensure proper functionality.
@@ -32,7 +33,7 @@ Harsh, David, Ishaan:
   - Create UML diagrams - Nathan.
 
 # November 07:
-- Write tests
+- Write tests: UI tests and Unit tests (don't connect to firebase, make kinda like a mock firebase)
 - Update UI Mockup
 - Update Wiki checklist of user stories for halfway point
 - Update Meeting notes to have more dates and corresponding details.
