@@ -37,3 +37,5 @@ Harsh, David, Ishaan:
 - Update UI Mockup
 - Update Wiki checklist of user stories for halfway point
 - Update Meeting notes to have more dates and corresponding details.
+- Organize files in Android project better.
+- Update backlog every time we finish something or is in progress. Assign the main person(s) working on each User Story.
