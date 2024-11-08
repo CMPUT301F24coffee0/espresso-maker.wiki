@@ -21,5 +21,5 @@ https://www.figma.com/design/XCIAVk6hiD88JFQ86qA8UO/coffee0-301-project?node-id=
 ![Attendee](https://github.com/user-attachments/assets/0499c08d-7cac-4af4-8819-79b155a587a7)
 
 ## Storyboard
-![Storyboard](https://github.com/user-attachments/assets/8c1322ec-eeb6-4e8b-bac1-686d296a8baa)
+![Storyboard](https://github.com/user-attachments/assets/b032e215-92f5-419d-8da0-c2d9816af1e8)
 
