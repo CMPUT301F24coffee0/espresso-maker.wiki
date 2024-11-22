@@ -39,3 +39,27 @@ Harsh, David, Ishaan:
 - Update Meeting notes to have more dates and corresponding details - Cristina
 - Organize files in Android project better.
 - Update backlog every time we finish something or is in progress. Assign the main person(s) working on each User Story.
+
+# November 21:
+**_1. Some key things to change/fix in our project from functionality as seen from our demo:_**
+- Fix some small bugs.
+- Fix the QR code scan.
+- Make sure each event is tied to a facility: if we delete a facility, the app should warn the user that all events linked to that facility will be deleted too.
+
+
+**_2. For project pt 4 - work distribution:_**
+
+David, Harsh, and Ishaan:
+- Fix the issues with the app's functionality from what we saw in our demo.
+- Implement remaining functionality.
+
+Nathan:
+- Testing (fix and finish)
+- Update UML
+
+Eric:
+- Testing (fix and finish)
+
+Cristina:
+- Update XMLs according to UI Mockups
+- Update Figma UI Mockup and Storyboard 
