@@ -81,9 +81,15 @@ Cristina:
   - In the create new event form: allow the user to exit the form on both pages with the 'x' button (page 1) and the 'exit form' button (page 2), and allow them to use the 'go back' button to go from page 2 to page 1.
   - Fix Edit Event.
   - Implement Admin functionality (Ishaan, Harsh, David)
-  - Finish the tests (Eric & Nathan)
+
+- Other things to finish and to remember:
+  - Finish the tests: use Firebase emulator or mockito (Eric & Nathan)
   - Update UML (Nathan)
   - Finish updating Figma UI Mockup & Storyboard (Cristina)
   - Finish updating the last XMLs according to UI Mockups (Cristina)
+  - Make sure to keep the Backlog up to date.
+  - Group our files by MVC and then group them by admin, attendee, and organizer inside that.
+  - Delete any commented code that we do not need before submitting.
+  - Add custom icon/image for our app (extra)
 
 
