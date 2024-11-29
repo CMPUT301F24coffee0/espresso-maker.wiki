@@ -63,3 +63,27 @@ Eric:
 Cristina:
 - Update XMLs according to UI Mockups
 - Update Figma UI Mockup and Storyboard 
+
+
+# November 28:
+- Issues to be fixed:
+  - Facilities need to be linked with Events (Two-way constraint).
+  - Input constraints for Making events: Date must be a timestamp > current timestamp; don't allow random numbers as the date.
+  - Event Page not opening upon scanning QR code.
+  - Organizers can only see the IDs of the users, we need to show them the names as well.
+  - If making an event on a different device and accepting it as an attendee on a different device, things break and it doesn't show accept / decline options.
+  - Can't update description in the Pending events section when it is actually changed in the Firebase db
+
+- Things to implement/finish: 
+  - Need to implement waiting list logic (in case an attendee denies invitation)
+  - Notifications for event decisions (Confirmed or Denied)
+  - Notification for waiting list candidates who get picked. 
+  - In the create new event form: allow the user to exit the form on both pages with the 'x' button (page 1) and the 'exit form' button (page 2), and allow them to use the 'go back' button to go from page 2 to page 1.
+  - Fix Edit Event.
+  - Implement Admin functionality (Ishaan, Harsh, David)
+  - Finish the tests (Eric & Nathan)
+  - Update UML (Nathan)
+  - Finish updating Figma UI Mockup & Storyboard (Cristina)
+  - Finish updating the last XMLs according to UI Mockups (Cristina)
+
+
