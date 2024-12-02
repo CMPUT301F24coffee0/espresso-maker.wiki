@@ -93,3 +93,6 @@ Cristina:
   - Add custom icon/image for our app (extra)
 
 
+# Dec 02:
+- We met one last time to test out everything in our app (functionality, UI & Unit tests) and make sure it runs smoothly.
+- We had a practice session for the demo.
