@@ -8,18 +8,21 @@ https://www.figma.com/design/XCIAVk6hiD88JFQ86qA8UO/coffee0-301-project?node-id=
 
 ## User Interface Mockup 
 
-**_Initial Screens (start page):_**
-![Auth](https://github.com/user-attachments/assets/c625718f-72cf-48a4-87ed-8fd84ddb2c6b)
+**_Initial Screens (splash screen and start up page):_**
+![Auth](https://github.com/user-attachments/assets/7eebe8c9-e946-41ea-96e5-1cfceb4e9303)
 
 **_Admin UI:_**
-![Admin](https://github.com/user-attachments/assets/7671424c-ad1b-4b8e-995e-959a303eac00)
+![Admin](https://github.com/user-attachments/assets/cb5ec232-c90d-4453-aa2c-7cfce4ba808b)
+
 
 **_Organizer UI:_**
-![Organizer](https://github.com/user-attachments/assets/db0d5580-7752-4589-bd2e-628df9165684)
+![Organizer](https://github.com/user-attachments/assets/669a3ddb-4d4b-4c64-b1e3-ec9338375cc7)
+
 
 **_Attendee UI:_**
-![Attendee](https://github.com/user-attachments/assets/0499c08d-7cac-4af4-8819-79b155a587a7)
+![Attendee](https://github.com/user-attachments/assets/a4702db7-5e9d-4588-b067-8a5b6d0e23a3)
+
 
 ## Storyboard
-![Storyboard](https://github.com/user-attachments/assets/b032e215-92f5-419d-8da0-c2d9816af1e8)
+![Storyboard](https://github.com/user-attachments/assets/3ed80feb-8cbc-4119-baca-312f25d5b909)
 
